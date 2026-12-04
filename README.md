@@ -1,4 +1,4 @@
-# Networks & Security Labs
+# Networks & System Security Labs
 
 Lab exercises for Weeks 1–9. Written and tested on **Windows** with **Python 3.11**.
 
