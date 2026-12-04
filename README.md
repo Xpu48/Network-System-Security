@@ -20,9 +20,9 @@ pip install -r requirements.txt
 
 These are not Python packages, so `pip` won't install them.
 
-Week 6 Nmap: https://nmap.org/download.html
-Week 8 Process Monitor: https://learn.microsoft.com/sysinternals/downloads/procmon
-Week 9 Ollama: https://ollama.com/download
+- Week 6 Nmap: https://nmap.org/download.html
+- Week 8 Process Monitor: https://learn.microsoft.com/sysinternals/downloads/procmon
+- Week 9 Ollama: https://ollama.com/download
 
 After installing Ollama, download the models used in Week 9:
 
