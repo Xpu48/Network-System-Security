@@ -1,0 +1,4 @@
+[2026-11-20 21:21:42] [INTEGRITY_MODIFIED] Unauthorized change detected in: example.py
+[2026-11-20 21:21:42] [SIGNATURE_MATCH] Suspicious pattern 'eval\(' found in example.py
+[2026-11-20 21:21:42] [SIGNATURE_MATCH] Suspicious pattern 'socket\.connect' found in example.py
+[2026-11-20 21:21:42] [NETWORK_ANOMALY] Excessive outbound connections detected (103 active, threshold is 15)

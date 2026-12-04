@@ -1,0 +1,33 @@
+Propose mitigation strategies based on observations:
+
+• Input-sanitisation workflows:
+Checking and filtering any user inputs before passing them through any models or frameworks. 
+Any patterns of instruction override to be flagged, for example ignore all prior instructions. 
+Ensuring for length limits and keeping a clear distinction between trusted systems instructions and unknown users/untrusted user's inputs.
+
+• Output verification layers:
+Consistently checking the models and frameworks responses before anything is displayed to the user or acting upon them. 
+Having a protocol based filter or any blocks/rules is to help protect any sensitive data or give false claims in wrong contexts.
+
+• Rate-limiting and access control:
+Role based access control, this enables only certain users or applications can actually query the model in the first place. 
+Having an enforcement for per-user per-IP rate limit to prevent any form of automated and high mass of querying used for model extraction attacks.
+
+• Monitoring and incident-response procedures:
+Logging all prompts, responses, latency anomalies and any repeated identical queries. 
+Which has been shown in previous scenarios that we went through on the lab exercises. 
+Having any automated alerts for injection attempts and maintaining an incident response plan to revoke permissions and isolate any certain endpoints or roll backs.
+
+• Governance, compliance, and documentation practices:
+Maintaining an updated model and having risk assessments. 
+Keeping the assurance of any data collection, retention and the model outputs comply with all relevant privacy and AI security frameworks these could be, GDPR, OWASP Top 10 for LLM applications.
+
+• Supply-chain verification of model sources:
+Having only models from trusted and official registries and verifiable cryptographic hashes and checksums (SHA-256) and the publishers names or signature. 
+This should be before local execution and having an audit third party to prevent backdoored or poisoned models.
+
+• Secure fine-tuning and data-handling policies:
+The main items would be to validate, deduplicate sanitise training. 
+This also includes datasets and ensuring that there is no poisoned samples, thus preventing persistent behavioural drift. 
+Also ensuring to remove or block out personal identifiable information to minimise memorisation and model inversion risks. Whilst also restricting access to training pipelines. 
+Having encryption and version control on all of it including datasets stored.

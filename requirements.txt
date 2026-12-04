@@ -1,0 +1,30 @@
+# Networks & Security labs - Python packages
+# Tested with Python 3.11 on Windows.
+# Install with:  pip install -r requirements.txt
+
+# Week 1 - Jupyter notebook
+notebook==7.6.5
+
+# Week 2 - RSA + AES encryption
+cryptography==42.0.8
+
+# Week 3 - Password hashing and 2FA
+bcrypt==4.0.1
+pyotp==2.12.4
+
+# Week 4 - Defence monitor (network check)
+psutil==7.2.2
+
+# Week 5 - Web vulnerability scanner
+wapiti3==3.2.3
+
+# Week 6 - Recon and port scanning
+requests==2.34.2
+python-nmap==0.7.1
+
+# Week 8 - Static malware analysis
+pefile==2024.8.26
+yara-python==4.5.4
+
+# Week 9 - Local LLM security tests
+ollama==0.6.4
